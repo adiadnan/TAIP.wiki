@@ -1,4 +1,4 @@
-``# Constraint satisfaction problem
+# Constraint satisfaction problem
 
 Constraint satisfaction problems (CSPs) are mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations. CSPs represent the entities in a problem as a homogeneous collection of finite constraints over variables, which is solved by constraint satisfaction methods.CSPs are the subject of intense research in both artificial intelligence and operations research, since the regularity in their formulation provides a common basis to analyze and solve problems of many seemingly unrelated families.
 
@@ -10,6 +10,12 @@ Backtracking is a general algorithm for finding all (or some) solutions to some 
 In constraint satisfaction, local consistency conditions are properties of constraint satisfaction problems related to the consistency of subsets of variables or constraints. They can be used to reduce the search space and make the problem easier to solve. Various kinds of local consistency conditions are leveraged, including node consistency, arc consistency, and path consistency.
 
 In computer science, local search is a heuristic method for solving computationally hard optimization problems. Local search can be used on problems that can be formulated as finding a solution maximizing a criterion among a number of candidate solutions.
+
+# Research teams
+# Tools
+* Consistency Based CSP Solver, http://aispace.org/constraint/
+* Google Optimization Tools, https://developers.google.com/optimization/cp/
+
 
 # Related articles and books
 *  "Constraint Satisfaction Problems: CSP Formalisms and Techniques" by Khaled Ghedira
@@ -38,3 +44,19 @@ In computer science, local search is a heuristic method for solving computationa
         Description: Details about The complexity of valued constraint satisfaction | BibTeX data for The complexity of valued constraint satisfaction
 
 * "Binarisation via dualisation for valued constraints" by David A. Cohen‚ Martin C. Cooper‚ Peter Jeavons and Stanislav Živný
+
+# Multi-objective evolutionary algorithms
+
+Multi-objective evolutionary algorithms is an area of multiple criteria decision making, that is concerned with mathematical optimization problems involving more than one objective function to be optimized simultaneously. Multi-objective optimization has been applied in many fields of science, including engineering, economics and logistics.
+
+# Tools
+
+* MOEA Framework is a free and open source Java library for developing and experimenting with multiobjective evolutionary algorithms (MOEAs) and other general-purpose multiobjective optimization algorithms. The MOEA Framework supports genetic algorithms, differential evolution, particle swarm optimization, genetic programming, grammatical evolution, and more. A number of algorithms are provided out-of-the-box, including NSGA-II, NSGA-III, ε-MOEA, GDE3, PAES, PESA2, SPEA2, IBEA, SMS-EMOA, SMPSO, OMOPSO, CMA-ES, and MOEA/D. In addition, the MOEA Framework provides the tools necessary to rapidly design, develop, execute and statistically test optimization algorithms.
+http://moeaframework.org/
+
+* This paper describes jMetal, an object-oriented Java-based framework aimed at the development, experimentation, and study of metaheuristics for solving multi-objective optimization problems. jMetal includes a number of classic and modern state-of-the-art optimizers, a wide set of benchmark problems, and a set of well-known quality indicators to assess the performance of the algorithms. The framework also provides support to carry out full experimental studies, which can be configured and executed by using jMetal’s graphical interface. Other features include the automatic generation of statistical information of the obtained results, and taking advantage of the current availability of multi-core processors to speed-up the running time of the experiments. In this work, we include two case studies to illustrate the use of jMetal in both solving a problem with a metaheuristic and designing and performing an experimental study.
+http://www.sciencedirect.com/science/article/pii/S0965997811001219
+
+# Relevant links
+
+* http://stochasticsolutions.com/pdf/comoga97.pdf
