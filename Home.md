@@ -69,3 +69,7 @@ emphasis placed on constraint satisfaction and objective function value as the o
 proceeds, usually yielding final populations which are both feasible and
 highly fit.
 http://stochasticsolutions.com/pdf/comoga97.pdf
+
+# Genetic algorithms
+
+In computer science and operations research, a genetic algorithm (GA) is a metaheuristic inspired by the process of natural selection that belongs to the larger class of evolutionary algorithms (EA). Genetic algorithms are commonly used to generate high-quality solutions to optimization and search problems by relying on bio-inspired operators such as mutation, crossover and selection.
