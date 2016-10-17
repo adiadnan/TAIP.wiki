@@ -59,4 +59,14 @@ http://www.sciencedirect.com/science/article/pii/S0965997811001219
 
 # Relevant links
 
-* http://stochasticsolutions.com/pdf/comoga97.pdf
+* COMOGA takes a dual perspective, considering a constrained optimisation
+problem sometimes as a constraint satisfaction problem, and sometimes as an unconstrained
+optimisation problem. These two formulations are treated simultaneously,
+using a single population, by basing each selection decision on the basis of
+either constraint violation or function value. A simple adaptive feedback mechanism
+couples the two formulations by adjusting the relative likelihood of these
+choices. Unlike penalty function approaches, COMOGA dynamically adapts the
+emphasis placed on constraint satisfaction and objective function value as the optimisation
+proceeds, usually yielding final populations which are both feasible and
+highly fit.
+http://stochasticsolutions.com/pdf/comoga97.pdf
