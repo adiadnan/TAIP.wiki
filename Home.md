@@ -12,7 +12,7 @@ In constraint satisfaction, local consistency conditions are properties of const
 In computer science, local search is a heuristic method for solving computationally hard optimization problems. Local search can be used on problems that can be formulated as finding a solution maximizing a criterion among a number of candidate solutions.
 
 # Related articles and books
-1.  "Constraint Satisfaction Problems: CSP Formalisms and Techniques" by Khaled Ghedira
+*  "Constraint Satisfaction Problems: CSP Formalisms and Techniques" by Khaled Ghedira
 
 Contents
 
@@ -25,16 +25,16 @@ Contents
 7. Constraint Satisfaction and Optimization Problems.
 8. Distibuted Constraint Satisfaction Problems.
 
-2. "Foundations of Constraint Satisfaction" by Edward Tsang
+* "Foundations of Constraint Satisfaction" by Edward Tsang
 
 Description: Foundations of Constraint Satisfaction discusses the foundations of constraint satisfaction and presents algorithms for solving constraint satisfaction problems (CSPs). Most of the algorithms described in this book are explained in pseudo code, and sometimes illustrated with Prolog codes (to illustrate how the algorithms could be implemented).
 
-3. "Tractable Classes of Binary CSPs Defined by Excluded Topological Minors" by David A. Cohen‚ Martin C. Cooper‚ Peter Jeavons and Stanislav Živný
+* "Tractable Classes of Binary CSPs Defined by Excluded Topological Minors" by David A. Cohen‚ Martin C. Cooper‚ Peter Jeavons and Stanislav Živný
 
 Description: Details about Tractable Classes of Binary CSPs Defined by Excluded Topological Minors | BibTeX data for Tractable Classes of Binary CSPs Defined by Excluded Topological Minors
 
-4. "The complexity of valued constraint satisfaction" by Peter Jeavons‚ Andrei Krokhin and Stanislav Živný
+* "The complexity of valued constraint satisfaction" by Peter Jeavons‚ Andrei Krokhin and Stanislav Živný
 
 Description: Details about The complexity of valued constraint satisfaction | BibTeX data for The complexity of valued constraint satisfaction
 
-5. "Binarisation via dualisation for valued constraints" by David A. Cohen‚ Martin C. Cooper‚ Peter Jeavons and Stanislav Živný
+* "Binarisation via dualisation for valued constraints" by David A. Cohen‚ Martin C. Cooper‚ Peter Jeavons and Stanislav Živný
