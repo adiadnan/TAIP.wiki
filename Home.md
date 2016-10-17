@@ -12,7 +12,7 @@ In constraint satisfaction, local consistency conditions are properties of const
 In computer science, local search is a heuristic method for solving computationally hard optimization problems. Local search can be used on problems that can be formulated as finding a solution maximizing a criterion among a number of candidate solutions.
 
 # Related articles and books
-1. "Constraint Satisfaction Problems: CSP Formalisms and Techniques" by Khaled Ghedira
+1.  "Constraint Satisfaction Problems: CSP Formalisms and Techniques" by Khaled Ghedira
 
 Contents
 
