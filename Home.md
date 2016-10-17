@@ -72,4 +72,33 @@ http://stochasticsolutions.com/pdf/comoga97.pdf
 
 # Genetic algorithms
 
-In computer science and operations research, a genetic algorithm (GA) is a metaheuristic inspired by the process of natural selection that belongs to the larger class of evolutionary algorithms (EA). Genetic algorithms are commonly used to generate high-quality solutions to optimization and search problems by relying on bio-inspired operators such as mutation, crossover and selection.
+In computer science and operations research, a genetic algorithm (GA) is a metaheuristic inspired by the process of natural selection that belongs to the larger class of evolutionary algorithms (EA). Genetic algorithms are commonly used to generate high-quality solutions to optimization and search problems by relying on bio-inspired operators such as mutation, crossover and selection. They have been successfully applied to a wide range of real-world problems of significant complexity. This paper is intended as an introduction to GAs aimed at immunologists and mathematicians interested in immunology. We describe how to construct a GA and the main strands of GA theory before speculatively identifying possible applications of GAs to the study of immunology. An illustrative example of using a GA for a medical optimal control problem is provided. The paper also includes a brief account of the related area of artificial immune systems.
+
+# Key people and research teams
+
+* Genetic Algorithms Research and Applications Group (GARAGe)
+http://garage.cse.msu.edu/
+
+* John McCall, David E. Goldberg, Melanie Mitchell, Poli, Langdon, McPhee and Irfan Younas
+
+# Related articles and books
+
+* "Genetic algorithms for modelling and optimisation" by John McCall
+http://ac.els-cdn.com/S0377042705000774/1-s2.0-S0377042705000774-main.pdf?_tid=392ea516-947e-11e6-8e7d-00000aab0f26&acdnat=1476718232_fb83f0ce7a3a5ed1b3e4353d6c910db0
+
+* "Genetic Algorithms in Search, Optimization, and Machine Learning" by David E. Goldberg
+https://www.amazon.com/dp/0201157675/?tag=stackoverfl08-20
+
+* "An Introduction to Genetic Algorithms" by Melanie Mitchell
+https://www.amazon.com/dp/0262631857/?tag=stackoverfl08-20
+
+* "A Field Guide to Genetic Programming" by Poli, Langdon, McPhee
+https://www.amazon.com/dp/1409200736/?tag=stackoverfl08-20
+
+ * "Using Genetic Algorithms for Large Scale Optimizationof Assignment, Planning and Rescheduling Problems" by Irfan Younas
+http://www.diva-portal.org/smash/get/diva2:708381/FULLTEXT01.pdf
+
+# Useful links
+
+* http://www.theprojectspot.com/tutorial-post/creating-a-genetic-algorithm-for-beginners/3
+* http://improve.dk/implementing-a-simple-genetic-algorithm/
