@@ -12,6 +12,9 @@ In constraint satisfaction, local consistency conditions are properties of const
 In computer science, local search is a heuristic method for solving computationally hard optimization problems. Local search can be used on problems that can be formulated as finding a solution maximizing a criterion among a number of candidate solutions.
 
 # Research teams
+* IBM Research - Haifa
+https://www.research.ibm.com/haifa/dept/vst/bg.shtml
+
 # Tools
 * Consistency Based CSP Solver, http://aispace.org/constraint/
 * Google Optimization Tools, https://developers.google.com/optimization/cp/
@@ -48,6 +51,14 @@ In computer science, local search is a heuristic method for solving computationa
 # Multi-objective evolutionary algorithms
 
 Multi-objective evolutionary algorithms is an area of multiple criteria decision making, that is concerned with mathematical optimization problems involving more than one objective function to be optimized simultaneously. Multi-objective optimization has been applied in many fields of science, including engineering, economics and logistics.
+
+# Key people and research teams
+
+* Professor Peter J. Fleming
+https://www.sheffield.ac.uk/acse/staff/peter_fleming
+
+* Evolutionary Computing and Multi-Criteria Decision Making
+https://www.sheffield.ac.uk/acse/staff/peter_fleming/ecmcdm
 
 # Tools
 
