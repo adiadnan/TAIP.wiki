@@ -59,8 +59,7 @@ http://www.sciencedirect.com/science/article/pii/S0965997811001219
 
 # Relevant links
 
-* COMOGA takes a dual perspective, considering a constrained optimisation
-problem sometimes as a constraint satisfaction problem, and sometimes as an unconstrained
+* COMOGA (Constrained Optimisation by Multi-Objective Genetic Algorithms) takes a dual perspective, considering a constrained optimisation problem sometimes as a constraint satisfaction problem, and sometimes as an unconstrained
 optimisation problem. These two formulations are treated simultaneously,
 using a single population, by basing each selection decision on the basis of
 either constraint violation or function value. A simple adaptive feedback mechanism
