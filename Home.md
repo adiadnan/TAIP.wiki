@@ -1,3 +1,15 @@
+# Important names in the field, research teams
+
+Researchers from Thoth 
+Thoth is motivated by today's context in which the quantity of digital images and videos available on-line continues to grow at a phenomenal speed. The main objectives of the team are: designing and learning structured models capable of representing this visual information; learning visual models from minimal supervision or unstructured meta-data; and large-scale learning and optimization. An additional focus of Thoth is on collection of appropriate datasets and design of accompanying evaluation protocols.
+
+Karteek Alahari 
+Zaid Harchaoui 
+Julien Mairal 
+Gregory Rogez 
+Cordelia Schmid (Head) 
+Jakob Verbeek 
+
 # Related Articles and books
 1.  "Word co-occurrence model" 
 Y Mori; H Takahashi & R Oka (1999). "Image-to-word transformation based on dividing and vector quantizing images with words.". Proceedings of the International Workshop on Multimedia Intelligent Storage and Retrieval Management.
@@ -23,3 +35,6 @@ With tagPix you can tag images and create realy nice tooltips. It’s pure devel
 
 3. Imagga API, https://imagga.com/
 The Imagga API is a set of image understanding and analysis technologies available as a web service that allows you to automate the process of analyzing, organizing and searching through large collections of unstructured images.
+
+4.Google Cloud Vision, https://cloud.google.com/vision/
+Google Cloud Vision API enables developers to understand the content of an image by encapsulating powerful machine learning models in an easy to use REST API. It quickly classifies images into thousands of categories (e.g., "sailboat", "lion", "Eiffel Tower"), detects individual objects and faces within images, and finds and reads printed words contained within images. You can build metadata on your image catalog, moderate offensive content, or enable new marketing scenarios through image sentiment analysis. Analyze images uploaded in the request or integrate with your image storage on Google Cloud Storage.
