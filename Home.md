@@ -4,12 +4,12 @@
 Thoth is motivated by today's context in which the quantity of digital images and videos available on-line continues to grow at a phenomenal speed. The main objectives of the team are: designing and learning structured models capable of representing this visual information; learning visual models from minimal supervision or unstructured meta-data; and large-scale learning and optimization. An additional focus of Thoth is on collection of appropriate datasets and design of accompanying evaluation protocols.
 
 Researchers:
-Karteek Alahari 
-Zaid Harchaoui 
-Julien Mairal 
-Gregory Rogez 
-Cordelia Schmid (Head) 
-Jakob Verbeek
+ * Karteek Alahari 
+ * Zaid Harchaoui 
+ * Julien Mairal 
+ * Gregory Rogez 
+ * Cordelia Schmid (Head) 
+ * Jakob Verbeek
 
 2. Stanford Vision Lab
 Research in our lab focuses on two intimately connected branches of vision research: computer vision and human vision. In both fields, we are intrigued by visual functionalities that give rise to semantically meaningful interpretations of the visual world.
