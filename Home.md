@@ -113,15 +113,21 @@ A distinguishing feature of the Stanford NLP Group is our effective combination 
 
 The Stanford NLP Group includes members of both the Linguistics Department and the Computer Science Department, and is part of the Stanford AI Lab.
 
+2.Dr. Richard Bandler
+
+Dr. Richard Bandler is the Co-Founder of the field of Neuro-Linguistic Programming. A distinguished visitor to Menninger's Foundation, a Keynote Speaker for many Associations and Foundations. He has participated at many grand rounds at teaching hospitals. He was an Associate Professor at UCSC and a Graduate Advisor at Colleges. The Society of NLP-Richard Bandler has over 600 Institutes around the world. Dr Bandler is a consultant to many Fortune 500 Companies., the US Military, US Intelligent Agencies, Major League Baseball teams, NFL players and Olympic Athletes. He is a true designer of training programs. He has been the CEO of several corporations from Training and Consulting companies to a Research and Development company specializing in Optics and Holographic Storage systems. Dr. Bandler has continued to improve and evolve the field of NLP and gone on to develop other seminars as well, Design Human Engineering, Persuasion Engineering, Neuro-Hypnotic Repatterning.
+
+3.John Grinder now refers to the original NLP modelling projects as Classic Code NLP; his more recent work is called New Code NLP. John Grinder initiated The New Code originally with Judith Delozier and more recently with Carmen Bostic St Clair. The New Code streamlines and brings significant enhancements to the now thirty year old Classic Code. John and Carmen deliver a full schedule of New Code NLP-based seminars around the world. 
+
 # Related Articles and books
-1.  *"Foundations of Statistical Natural Language Processing" 
+1.  "Foundations of Statistical Natural Language Processing" 
  This book is designed as a thorough introduction to statistical approaches to natural language processing.
  Chris Manning and Hinrich Schütze
-2.  *"Speech and Language Processing" 
+2.  "Speech and Language Processing" 
  An Introduction to Natural Language Processing, Computational Linguistics
 and Speech Recognition
  Dan Jurafsky and James H. Martin
-3. *"Building Natural Language Generation Systems (Studies in Natural Language Processing)" 
+3. "Building Natural Language Generation Systems (Studies in Natural Language Processing)" 
  This book explains how to build Natural Language Generation (NLG) systems - computer software systems which use techniques from artificial intelligence and computational linguistics to automatically generate understandable texts in English or other human languages, either in isolation or as part of multimedia documents, Web pages, and speech output systems. 
  Ehud Reiter and Robert Dale 
 
