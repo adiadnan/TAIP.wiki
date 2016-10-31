@@ -1,4 +1,4 @@
-# # **Requirment Analysis **
+# Requirment Analysis 
 
 Given an image and a description of a house, the goal is to be able to:
 
