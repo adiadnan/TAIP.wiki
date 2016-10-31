@@ -4,7 +4,7 @@ Given an image and a description of a house, the goal is to be able to:
 
 Interpret the text in the description and extract relevant information that would interest a potential buyer (ex: the house has 2 bedrooms)  by means of natural language processing (NLP). 
 
-Complete the information given by the description with information extracted from the picture, using digital image processing algorithms for object recognition. Therefore, the program must be able to discover relevant data such us how many floors does the house have, does it have a yard or not, how many swimming pools does it have etc). The purpose is to bring out new information regarding the house, ignoring what we already know from the description. 
+Complete the information given by the description with new information extracted from the picture, using digital image processing algorithms for object recognition. Therefore, the program must be able to discover relevant data that wasn't explicitly mentioned such us how many floors does the house have, does it have a yard or not, how many swimming pools does it have etc). 
 
 # Computer vision 
 
