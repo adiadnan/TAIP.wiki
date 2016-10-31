@@ -114,14 +114,14 @@ A distinguishing feature of the Stanford NLP Group is our effective combination 
 The Stanford NLP Group includes members of both the Linguistics Department and the Computer Science Department, and is part of the Stanford AI Lab.
 
 # Related Articles and books
-1.  "Foundations of Statistical Natural Language Processing" 
+1.  *"Foundations of Statistical Natural Language Processing" 
  This book is designed as a thorough introduction to statistical approaches to natural language processing.
  Chris Manning and Hinrich Schütze
-2.  "Speech and Language Processing" 
+2.  *"Speech and Language Processing" 
  An Introduction to Natural Language Processing, Computational Linguistics
 and Speech Recognition
  Dan Jurafsky and James H. Martin
-3. "Building Natural Language Generation Systems (Studies in Natural Language Processing)" 
+3. *"Building Natural Language Generation Systems (Studies in Natural Language Processing)" 
  This book explains how to build Natural Language Generation (NLG) systems - computer software systems which use techniques from artificial intelligence and computational linguistics to automatically generate understandable texts in English or other human languages, either in isolation or as part of multimedia documents, Web pages, and speech output systems. 
  Ehud Reiter and Robert Dale 
 
