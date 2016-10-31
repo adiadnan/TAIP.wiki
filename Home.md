@@ -87,20 +87,20 @@ Google Cloud Vision API enables developers to understand the content of an image
 
 # Natural Language Processing
 
-**Natural language processing is a field of computer science, artificial intelligence, and computational linguistics concerned with the interactions between computers and human (natural) languages. As such, NLP is related to the area of human–computer interaction. 
+  Natural language processing is a field of computer science, artificial intelligence, and computational linguistics concerned with the interactions between computers and human (natural) languages. As such, NLP is related to the area of human–computer interaction. 
 
-*NLP is used to analyze text, allowing machines to understand how human’s speak. This human-computer interaction enables real-world applications like automatic text summarization, sentiment analysis, topic extraction, named entity recognition, parts-of-speech tagging, relationship extraction, stemming, and more. NLP is commonly used for text mining, machine translation, and automated question answering.
+  NLP is used to analyze text, allowing machines to understand how human’s speak. This human-computer interaction enables real-world applications like automatic text summarization, sentiment analysis, topic extraction, named entity recognition, parts-of-speech tagging, relationship extraction, stemming, and more. NLP is commonly used for text mining, machine translation, and automated question answering.
 
-*NLP is characterized as a hard problem in computer science. Human language is rarely precise, or plainly spoken. To understand human language is to understand not only the words, but the concepts and how they’re linked together to create meaning. Despite language being one of the easiest things for humans to learn, the ambiguity of language is what makes natural language processing a difficult problem for computers to master.
+  NLP is characterized as a hard problem in computer science. Human language is rarely precise, or plainly spoken. To understand human language is to understand not only the words, but the concepts and how they’re linked together to create meaning. Despite language being one of the easiest things for humans to learn, the ambiguity of language is what makes natural language processing a difficult problem for computers to master.
 
-*Current approaches to NLP are based on machine learning, a type of artificial intelligence that examines and uses patterns in data to improve a program's own understanding. Most of the research being done on natural language processing revolves around search, especially enterprise search.  
+  Current approaches to NLP are based on machine learning, a type of artificial intelligence that examines and uses patterns in data to improve a program's own understanding. Most of the research being done on natural language processing revolves around search, especially enterprise search.  
 
-Common NLP tasks in software programs today include:
+  Common NLP tasks in software programs today include:
 
-Sentence segmentation, part-of-speech tagging and parsing.
-Deep analytics.
-Named entity extraction.
-Co-reference resolution.
+  - Sentence segmentation, part-of-speech tagging and parsing.
+  - Deep analytics.
+  - Named entity extraction.
+  - Co-reference resolution.
 
 
 # Important names in the field, research teams
@@ -132,10 +132,10 @@ Ehud Reiter and Robert Dale
 2. Natural Language Toolkit (NLTK): http://www.nltk.org/
    - a Python library that provides modules for processing text, classifying, tokenizing, stemming, tagging, parsing, and more.
 
-3.Standford NLP: http://nlp.stanford.edu/
+3. Standford NLP: http://nlp.stanford.edu/
   - a suite of NLP tools that provide part-of-speech tagging, the named entity recognizer, coreference resolutionsystem, sentiment analysis, and more.
 
-4.MALLET: http://mallet.cs.umass.edu/
+4. MALLET: http://mallet.cs.umass.edu/
   - a Java package that provides Latent Dirichlet Allocation, document classification, clustering, topic modeling, information extraction, and more.
 
 
