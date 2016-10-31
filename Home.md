@@ -14,6 +14,19 @@ The classical problem in computer vision, image processing, and machine vision i
 
 **Detection**– the image data are scanned for a specific condition. Examples include detection of possible abnormal cells or tissues in medical images or detection of a vehicle in an automatic road toll system. Detection based on relatively simple and fast computations is sometimes used for finding smaller regions of interesting image data which can be further analyzed by more computationally demanding techniques to produce a correct interpretation.
 
+### Several specialized tasks based on recognition exist, such as:
+
+**Content-based image retrieval** – finding all images in a larger set of images which have a specific content. The content can be specified in different ways, for example in terms of similarity relative a target image (give me all images similar to image X), or in terms of high-level search criteria given as text input (give me all images which contains many houses, are taken during winter, and have no cars in them).
+
+**Pose estimation** – estimating the position or orientation of a specific object relative to the camera. An example application for this technique would be assisting a robot arm in retrieving objects from a conveyor belt in an assembly line situation or picking parts from a bin.
+
+**Optical character recognition (OCR)** – identifying characters in images of printed or handwritten text, usually with a view to encoding the text in a format more amenable to editing or indexing (e.g. ASCII).
+
+**2D Code reading Reading** of 2D codes such as data matrix and QR codes.
+
+**Facial recognition**
+
+**Shape Recognition Technology (SRT)** in people counter systems differentiating human beings (head and shoulder patterns) from objects
 
 # Important names in the field, research teams
 
