@@ -84,3 +84,55 @@ The Imagga API is a set of image understanding and analysis technologies availab
 
 4.Google Cloud Vision, https://cloud.google.com/vision/
 Google Cloud Vision API enables developers to understand the content of an image by encapsulating powerful machine learning models in an easy to use REST API. It quickly classifies images into thousands of categories (e.g., "sailboat", "lion", "Eiffel Tower"), detects individual objects and faces within images, and finds and reads printed words contained within images. You can build metadata on your image catalog, moderate offensive content, or enable new marketing scenarios through image sentiment analysis. Analyze images uploaded in the request or integrate with your image storage on Google Cloud Storage.
+
+# Natural Language Processing
+
+**Natural language processing is a field of computer science, artificial intelligence, and computational linguistics concerned with the interactions between computers and human (natural) languages. As such, NLP is related to the area of human–computer interaction. 
+
+*NLP is used to analyze text, allowing machines to understand how human’s speak. This human-computer interaction enables real-world applications like automatic text summarization, sentiment analysis, topic extraction, named entity recognition, parts-of-speech tagging, relationship extraction, stemming, and more. NLP is commonly used for text mining, machine translation, and automated question answering.
+
+*NLP is characterized as a hard problem in computer science. Human language is rarely precise, or plainly spoken. To understand human language is to understand not only the words, but the concepts and how they’re linked together to create meaning. Despite language being one of the easiest things for humans to learn, the ambiguity of language is what makes natural language processing a difficult problem for computers to master.
+
+*Current approaches to NLP are based on machine learning, a type of artificial intelligence that examines and uses patterns in data to improve a program's own understanding. Most of the research being done on natural language processing revolves around search, especially enterprise search.  
+
+Common NLP tasks in software programs today include:
+
+Sentence segmentation, part-of-speech tagging and parsing.
+Deep analytics.
+Named entity extraction.
+Co-reference resolution.
+
+
+# Important names in the field, research teams
+
+1. The Stanford NLP Group 
+
+The Natural Language Processing Group at Stanford University is a team of faculty, postdocs, programmers and students who work together on algorithms that allow computers to process and understand human languages. Our work ranges from basic research in computational linguistics to key applications in human language technology, and covers areas such as sentence understanding, automatic question answering, machine translation, syntactic parsing and tagging, sentiment analysis, and models of text and visual scenes, as well as applications of natural language processing to the digital humanities and computational social sciences.
+
+A distinguishing feature of the Stanford NLP Group is our effective combination of sophisticated and deep linguistic modeling and data analysis with innovative probabilistic, machine learning, and deep learning approaches to NLP. Our research has resulted in state-of-the-art technology for robust, broad-coverage natural-language processing in a number of languages. We provide a widely used, integrated NLP toolkit, Stanford CoreNLP. Particular technologies include our competition-winning coreference resolution system; a high speed, high performance neural network dependency parser; a state-of-the-art part-of-speech tagger; a competition-winning named entity recognizer; and algorithms for processing Arabic, Chinese, French, German, and Spanish text.
+
+The Stanford NLP Group includes members of both the Linguistics Department and the Computer Science Department, and is part of the Stanford AI Lab.
+
+# Related Articles and books
+1.  "Foundations of Statistical Natural Language Processing" 
+Chris Manning and Hinrich Schütze
+2.  "Speech and Language Processing" 
+Dan Jurafsky and James H. Martin
+3. "Building Natural Language Generation Systems (Studies in Natural Language Processing)" 
+This book explains how to build Natural Language Generation (NLG) systems - computer software systems which use techniques from artificial intelligence and computational linguistics to automatically generate understandable texts in English or other human languages, either in isolation or as part of multimedia documents, Web pages, and speech output systems. 
+Ehud Reiter and Robert Dale 
+
+# Resources and tools available
+1. Apache OpenNLP: https://opennlp.apache.org/
+# a machine learning toolkit that provides tokenizers, sentence segmentation, part-of-speech tagging, named entity extraction, chunking, parsing, coreference resolution, and more.
+
+2. Natural Language Toolkit (NLTK): http://www.nltk.org/
+# a Python library that provides modules for processing text, classifying, tokenizing, stemming, tagging, parsing, and more.
+
+3.Standford NLP: http://nlp.stanford.edu/
+#a suite of NLP tools that provide part-of-speech tagging, the named entity recognizer, coreference resolutionsystem, sentiment analysis, and more.
+
+4.MALLET: http://mallet.cs.umass.edu/
+a Java package that provides Latent Dirichlet Allocation, document classification, clustering, topic modeling, information extraction, and more.
+
+
