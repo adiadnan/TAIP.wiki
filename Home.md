@@ -28,7 +28,7 @@ The classical problem in computer vision, image processing, and machine vision i
 
 **Optical character recognition (OCR)** – identifying characters in images of printed or handwritten text, usually with a view to encoding the text in a format more amenable to editing or indexing (e.g. ASCII).
 
-**2D Code reading Reading** of 2D codes such as data matrix and QR codes.
+**2D Code reading** - Reading of 2D codes such as data matrix and QR codes.
 
 **Facial recognition**
 
